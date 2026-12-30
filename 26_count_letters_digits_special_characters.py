@@ -34,6 +34,7 @@ text = "Python123@AI!"
 if text == "":
     print("Empty String")
 else:
+    
     letters = 0
     digits = 0
     special = 0
