@@ -33,7 +33,6 @@ text = "Python Programming AI"
 if text == "":
     print("Empty String")
 else:
-
     uppercase = 0
     lowercase = 0
 
