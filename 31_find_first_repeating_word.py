@@ -32,7 +32,6 @@ text = "apple banana mango apple orange banana"
 # text = "hello world hello"
 # text = "one two three"
 # # text = "a a b b"
-# # text = "python python"
 
 seen = set()
 found = False
